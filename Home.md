@@ -12,7 +12,7 @@
 # 如何操作
 ## 1.启动
 在IDE中的话直接可以启动server的main方法和clien端的javaFX的main方法即可
-想部署服务器,在控制台mvn clean install 在target目录下找到jar包放在指定位置执行:nohup java -Dfile.encoding=utf-8 -jar server-1.0-SNAPSHOT.jar >>log.file 2>&1 &即可!
+想部署服务器,在控制台mvn clean install 在target目录下找到jar包放在指定位置执行:nohup java -Dfile.encoding=utf-8 -jar server-1.0-SNAPSHOT.jar >log.file 2>&1 &即可!
 IDE无法启动多个clien端的.可以在jar所在位置,cmd进入命令行,执行 java -Dfile.encoding=utf-8 -jar client-1.0-SNAPSHOT.jar 即可启动额外的客户端.
 
 ## 2.功能
